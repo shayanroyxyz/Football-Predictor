@@ -1,0 +1,189 @@
+[
+  {
+    "league": "Liga MX",
+    "is_latam": true,
+    "is_asian": false,
+    "is_euro_cup": false,
+    "home": "Cruz Azul",
+    "away": "Guadalajara",
+    "commence_time": "2026-12-11T02:00:00Z",
+    "match_date": "11 Dec 2026",
+    "match_time": "02:00 UTC",
+    "bookmaker": "SportsBet",
+    "probabilities": {
+      "home_win_pct": 37.8,
+      "draw_pct": 31.4,
+      "away_win_pct": 30.9
+    }
+  },
+  {
+    "league": "Primera Divisi\u00f3n - Argentina",
+    "is_latam": true,
+    "is_asian": false,
+    "is_euro_cup": false,
+    "home": "Rosario Central",
+    "away": "River Plate",
+    "commence_time": "2026-12-12T18:00:00Z",
+    "match_date": "12 Dec 2026",
+    "match_time": "18:00 UTC",
+    "bookmaker": "Pinnacle",
+    "probabilities": {
+      "home_win_pct": 24.3,
+      "draw_pct": 31.5,
+      "away_win_pct": 44.2
+    }
+  },
+  {
+    "league": "Liga MX",
+    "is_latam": true,
+    "is_asian": false,
+    "is_euro_cup": false,
+    "home": "Guadalajara",
+    "away": "Cruz Azul",
+    "commence_time": "2026-12-13T00:00:00Z",
+    "match_date": "13 Dec 2026",
+    "match_time": "00:00 UTC",
+    "bookmaker": "FanDuel",
+    "probabilities": {
+      "home_win_pct": 45.6,
+      "draw_pct": 29.2,
+      "away_win_pct": 25.2
+    }
+  },
+  {
+    "league": "UEFA Nations League",
+    "is_latam": false,
+    "is_asian": false,
+    "is_euro_cup": true,
+    "home": "Belgium",
+    "away": "Germany",
+    "commence_time": "2027-03-25T19:45:00Z",
+    "match_date": "25 Mar 2027",
+    "match_time": "19:45 UTC",
+    "bookmaker": "Unibet",
+    "probabilities": {
+      "home_win_pct": 35.2,
+      "draw_pct": 26.3,
+      "away_win_pct": 38.4
+    }
+  },
+  {
+    "league": "UEFA Nations League",
+    "is_latam": false,
+    "is_asian": false,
+    "is_euro_cup": true,
+    "home": "Bosnia & Herzegovina",
+    "away": "Denmark",
+    "commence_time": "2027-03-25T19:45:00Z",
+    "match_date": "25 Mar 2027",
+    "match_time": "19:45 UTC",
+    "bookmaker": "Unibet",
+    "probabilities": {
+      "home_win_pct": 29.3,
+      "draw_pct": 27.2,
+      "away_win_pct": 43.6
+    }
+  },
+  {
+    "league": "UEFA Nations League",
+    "is_latam": false,
+    "is_asian": false,
+    "is_euro_cup": true,
+    "home": "Spain",
+    "away": "France",
+    "commence_time": "2027-03-25T19:45:00Z",
+    "match_date": "25 Mar 2027",
+    "match_time": "19:45 UTC",
+    "bookmaker": "Unibet",
+    "probabilities": {
+      "home_win_pct": 42.5,
+      "draw_pct": 27.9,
+      "away_win_pct": 29.7
+    }
+  },
+  {
+    "league": "UEFA Nations League",
+    "is_latam": false,
+    "is_asian": false,
+    "is_euro_cup": true,
+    "home": "Hungary",
+    "away": "Serbia",
+    "commence_time": "2027-03-25T19:45:00Z",
+    "match_date": "25 Mar 2027",
+    "match_time": "19:45 UTC",
+    "bookmaker": "Unibet",
+    "probabilities": {
+      "home_win_pct": 36.7,
+      "draw_pct": 27.9,
+      "away_win_pct": 35.3
+    }
+  },
+  {
+    "league": "UEFA Nations League",
+    "is_latam": false,
+    "is_asian": false,
+    "is_euro_cup": true,
+    "home": "Norway",
+    "away": "England",
+    "commence_time": "2027-03-27T17:00:00Z",
+    "match_date": "27 Mar 2027",
+    "match_time": "17:00 UTC",
+    "bookmaker": "Unibet",
+    "probabilities": {
+      "home_win_pct": 30.7,
+      "draw_pct": 26.4,
+      "away_win_pct": 42.9
+    }
+  },
+  {
+    "league": "UEFA Nations League",
+    "is_latam": false,
+    "is_asian": false,
+    "is_euro_cup": true,
+    "home": "Republic of Ireland",
+    "away": "Croatia",
+    "commence_time": "2027-03-27T19:45:00Z",
+    "match_date": "27 Mar 2027",
+    "match_time": "19:45 UTC",
+    "bookmaker": "Unibet",
+    "probabilities": {
+      "home_win_pct": 24.2,
+      "draw_pct": 25.6,
+      "away_win_pct": 50.2
+    }
+  },
+  {
+    "league": "UEFA Nations League",
+    "is_latam": false,
+    "is_asian": false,
+    "is_euro_cup": true,
+    "home": "Netherlands",
+    "away": "Portugal",
+    "commence_time": "2027-03-27T19:45:00Z",
+    "match_date": "27 Mar 2027",
+    "match_time": "19:45 UTC",
+    "bookmaker": "Unibet",
+    "probabilities": {
+      "home_win_pct": 39.3,
+      "draw_pct": 26.7,
+      "away_win_pct": 34.0
+    }
+  },
+  {
+    "league": "UEFA Nations League",
+    "is_latam": false,
+    "is_asian": false,
+    "is_euro_cup": true,
+    "home": "Slovenia",
+    "away": "Wales",
+    "commence_time": "2027-03-27T19:45:00Z",
+    "match_date": "27 Mar 2027",
+    "match_time": "19:45 UTC",
+    "bookmaker": "Unibet",
+    "probabilities": {
+      "home_win_pct": 36.0,
+      "draw_pct": 28.4,
+      "away_win_pct": 35.6
+    }
+  }
+]
